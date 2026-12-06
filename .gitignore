@@ -10,9 +10,12 @@ artifacts/*
 artifacts/installer/*
 !artifacts/installer/Win10Clean-Setup-*.exe
 
-## IDE
+## IDE 与本地工具缓存（隐藏目录由编辑器/命令行工具生成）
 .vs/
 .idea/
+.work*/
+.local/
+.cache/
 *.user
 *.suo
 
@@ -22,8 +25,7 @@ artifacts/installer/*
 TestResults/
 screenshots/
 
-## 本地工具与配置（真实环境变量不应提交）
-.workbuddy/
+## 本地配置（真实环境变量不应提交）
 .env
 appsettings.Development.json
 appsettings.Local.json
