@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Win10Clean.Protocol</RootNamespace>
+    <Description>界面进程与后台服务之间的消息定义。只包含数据，不包含任何行为。</Description>
+  </PropertyGroup>
+
+</Project>

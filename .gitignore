@@ -1,0 +1,29 @@
+## 编译产物
+bin/
+obj/
+publish/
+out/
+
+## 发布目录与安装包：只把编译好的安装包留在仓库里
+artifacts/*
+!artifacts/installer/
+artifacts/installer/*
+!artifacts/installer/Win10Clean-Setup-*.exe
+
+## IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+## 日志与临时文件
+*.log
+*.tmp
+TestResults/
+screenshots/
+
+## 本地工具与配置（真实环境变量不应提交）
+.workbuddy/
+.env
+appsettings.Development.json
+appsettings.Local.json

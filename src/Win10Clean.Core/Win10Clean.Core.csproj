@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Win10Clean.Core</RootNamespace>
+    <Description>清理规则、路径安全守卫、扫描枚举与隔离区。不依赖界面或服务。</Description>
+  </PropertyGroup>
+
+</Project>

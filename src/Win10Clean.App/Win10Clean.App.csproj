@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace>Win10Clean.App</RootNamespace>
+    <AssemblyName>Win10Clean.App</AssemblyName>
+    <Description>Win10Clean 桌面客户端。</Description>
+    <!-- 任务栏、开始菜单、文件资源管理器里显示的程序图标。 -->
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 同一个 .ico 也作为资源嵌入，窗口标题栏用它（任务栏和开始菜单要的是 .ico 的多尺寸）。 -->
+    <Resource Include="Assets\app.ico" />
+    <!-- 侧栏图标用 256 像素的 PNG 缩到 36 像素，比让 WPF 从 .ico 里挑一帧再缩放更干净。 -->
+    <Resource Include="Assets\app-256.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Win10Clean.Core\Win10Clean.Core.csproj" />
+    <ProjectReference Include="..\Win10Clean.Protocol\Win10Clean.Protocol.csproj" />
+    <ProjectReference Include="..\Win10Clean.Scanner\Win10Clean.Scanner.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

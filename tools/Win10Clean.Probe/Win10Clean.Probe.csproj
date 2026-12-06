@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Win10Clean.Probe</RootNamespace>
+    <AssemblyName>Win10Clean.Probe</AssemblyName>
+    <Description>开发诊断工具：连接 Win10Clean 后台服务，发送只读请求（ping / scan / quarantine）。故意不实现清理操作。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Win10Clean.Core\Win10Clean.Core.csproj" />
+    <ProjectReference Include="..\..\src\Win10Clean.Protocol\Win10Clean.Protocol.csproj" />
+  </ItemGroup>
+
+</Project>

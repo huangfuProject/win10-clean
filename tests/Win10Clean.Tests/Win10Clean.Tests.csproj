@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- 测试只覆盖核心库、协议和扫描器；不触碰界面上真实存在的用户目录，文件系统测试全部在自建的临时目录里进行。 -->
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <TargetFramework>net10.0-windows</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Win10Clean.Core\Win10Clean.Core.csproj" />
+    <ProjectReference Include="..\..\src\Win10Clean.Protocol\Win10Clean.Protocol.csproj" />
+    <ProjectReference Include="..\..\src\Win10Clean.Scanner\Win10Clean.Scanner.csproj" />
+  </ItemGroup>
+
+</Project>

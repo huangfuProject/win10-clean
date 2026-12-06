@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>Win10Clean.FakeUninstaller</RootNamespace>
+    <AssemblyName>Win10Clean.FakeUninstaller</AssemblyName>
+    <Description>界面自测用的假卸载程序：等两秒、删掉自己的卸载登记、留下安装目录。</Description>
+  </PropertyGroup>
+
+</Project>

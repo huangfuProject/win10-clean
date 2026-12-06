@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>Win10Clean.Scanner</RootNamespace>
+    <Description>并行垃圾文件扫描引擎。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Win10Clean.Core\Win10Clean.Core.csproj" />
+  </ItemGroup>
+
+</Project>

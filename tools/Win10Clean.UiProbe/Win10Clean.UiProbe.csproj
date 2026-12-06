@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>Win10Clean.UiProbe</RootNamespace>
+    <AssemblyName>Win10Clean.UiProbe</AssemblyName>
+    <Description>界面冒烟测试工具：启动界面程序，按名称点击控件并对窗口截图。</Description>
+  </PropertyGroup>
+
+</Project>
