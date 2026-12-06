@@ -45,7 +45,7 @@ Windows 自带的磁盘清理只认几类文件，注册表和启动项散落在
 
 ## 安装
 
-从 [Releases](https://github.com/huangfuProject/win10-clean/releases) 下载 `Win10Clean-Setup-x.y.z.exe` 直接运行，不需要预装 .NET 运行时（安装包自带，约 69 MB，装好占用约 210 MB）。
+从 [Releases](https://github.com/huangfuProject/win10-clean/releases) 下载 `Win10Clean-Setup-x.y.z.exe` 直接运行（仓库里 `artifacts/installer/` 下也放了同一份构建产物），不需要预装 .NET 运行时（安装包自带，约 69 MB，装好占用约 210 MB）。
 
 - **要求**：Windows 10 1809 以上或 Windows 11，64 位。
 - **需要管理员权限**：安装包要注册一个名为 `Win10Clean.Service` 的系统服务，用来处理需要 SYSTEM 权限的清理和注册表写入。
